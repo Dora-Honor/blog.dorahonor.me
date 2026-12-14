@@ -1,14 +1,17 @@
 # 自动合并 Dependabot PR
 name: Auto merge Dependabot PRs
 
+# 触发条件：当 Dependabot 创建或更新拉取请求时
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
 
+# 权限设置，允许写入内容和拉取请求
 permissions:
   contents: write
   pull-requests: write
 
+# 作业定义
 jobs:
   auto-merge:
     if: github.actor == 'dependabot[bot]'
