@@ -2,6 +2,7 @@
 title: 友情链接 Link
 date: 2025-07-05 01:17:04
 type: "link"
+flink_url: https://assets.dorahonor.me/json/link.json
 ---
 
 <!-- 用于分割线 -->
